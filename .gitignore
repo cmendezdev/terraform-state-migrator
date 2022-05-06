@@ -1,0 +1,31 @@
+# Binaries
+terraform-state-migrator
+terraform-state-migrator.exe
+dist/
+bin/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+*.out
+coverage.html
+
+# Dependencies
+vendor/
+
+# Config with secrets (users should copy from example)
+config.yaml
+config.yml
+*.local.yaml
+
+# Go build cache
+.cache/
