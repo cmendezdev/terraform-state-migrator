@@ -130,3 +130,4 @@ The locking mechanism is best-effort. If your DynamoDB table doesn't exist or yo
 ## License
 
 MIT - see [LICENSE](LICENSE)
+
