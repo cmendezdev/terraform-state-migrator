@@ -1,0 +1,31 @@
+# terraform-state-migrator configuration
+# Copy this file to config.yaml and fill in your values.
+
+source:
+  type: s3
+  bucket: my-terraform-state-bucket
+  key: prod/terraform.tfstate
+  region: us-east-1
+  # Optional: DynamoDB table for state locking
+  lock_table: terraform-locks
+  # Optional: AWS profile to use
+  profile: source-account
+
+destination:
+  type: s3
+  bucket: my-new-terraform-state-bucket
+  key: prod/terraform.tfstate
+  region: us-west-2
+  # Optional: DynamoDB table for state locking
+  lock_table: terraform-locks
+  # Optional: AWS profile to use
+  profile: destination-account
+
+# Migration options
+options:
+  # If true, deletes the state from the source backend after successful migration
+  cleanup_source: false
+  # Maximum number of times to retry acquiring the state lock
+  lock_retries: 10
+  # Seconds to wait between lock acquisition attempts
+  lock_retry_delay: 5
