@@ -29,4 +29,3 @@ options:
   lock_retries: 10
   # Seconds to wait between lock acquisition attempts
   lock_retry_delay: 5
-
