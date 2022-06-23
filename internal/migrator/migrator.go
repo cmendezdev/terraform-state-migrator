@@ -186,4 +186,3 @@ func validateState(state *backend.StateData) error {
 	}
 	return nil
 }
-
