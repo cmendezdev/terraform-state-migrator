@@ -96,4 +96,3 @@ func (c *Config) setDefaults() {
 		c.Options.LockRetryDelay = 5
 	}
 }
-
