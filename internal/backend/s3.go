@@ -121,3 +121,4 @@ func (b *s3Backend) Delete() error {
 func (b *s3Backend) String() string {
 	return fmt.Sprintf("s3://%s/%s", b.bucket, b.key)
 }
+
