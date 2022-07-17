@@ -162,4 +162,3 @@ func isConditionalCheckFailed(err error) bool {
 	_, ok := err.(*dynamodb.ConditionalCheckFailedException)
 	return ok
 }
-
