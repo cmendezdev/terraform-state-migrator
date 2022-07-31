@@ -44,3 +44,4 @@ func NewDynamoDBLocker(region, table, bucket, key string, maxRetries int, retryD
 func LockID(bucket, key string) string {
 	return fmt.Sprintf("%s/%s-md5", bucket, key)
 }
+
