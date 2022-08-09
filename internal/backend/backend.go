@@ -46,3 +46,4 @@ func New(cfg config.BackendConfig) (Backend, error) {
 		return nil, fmt.Errorf("unknown backend type: %q", cfg.Type)
 	}
 }
+
